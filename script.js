@@ -519,7 +519,7 @@ function finalSubmit() {
 
     // Existing Google Apps Script Web App URL
     let url =
-        "https://script.google.com/macros/s/AKfycbyhR7V3SJ0WSJ6Ply6iLPJuRaS-kgQudht5OLWw2TH-IOKLgwkUETvMjFSYmc2VONd8Fw/exec";
+        "https://script.google.com/macros/s/AKfycbxIQgIlk2yPkgO41iqJYoKX40TFdLnitmpYy7_razfGKdzFsL65Zvi_N0ChSvlLvOjF/exec";
 
     url += "?name=" + encodeURIComponent(name);
     url += "&mobile=" + encodeURIComponent(mobile);
